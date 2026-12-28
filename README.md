@@ -1,2 +1,19 @@
-# virtax-holiday-hackathon-2026
-virtax Holiday Hackathon project and timeline
+# virtax Holiday Hackathon
+
+virtax Holiday Hackathonへ提出するプロジェクトです。
+
+- 公式: https://virtax.dev/hackathon/
+- 締切: 2027-01-03（日）07:59 JST
+- 状態: Linux環境確認済み、テーマ決定待ち
+- 開発開始: 未開始
+
+## 経緯
+
+参加意思決定、環境確認、チーム登録、開発開始、提出までの経緯は `TIMELINE.md` に追記します。
+
+## 既存物・第三者コード・AI利用
+
+- このリポジトリ作成時点で、作品コードはまだ入っていません。
+- 既存コードを取り込む場合は、取り込み前後のコミットを分け、大会期間中に作った範囲をREADMEへ明記します。
+- 第三者コードは各ライセンスに従い、由来を記録します。
+- AI生成コードを使う場合は、範囲を記録します。
