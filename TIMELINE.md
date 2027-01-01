@@ -8,3 +8,4 @@
 - 2026-12-28（月）: 別環境「カクエイ」はmacOSホストで、Linux環境の有無は『未取得』。
 - 2026-12-28（月）: 個人リポジトリ `nifoche/virtax-holiday-hackathon-2026` を公開で作成し、READMEとTIMELINEを置いた。
 - 未実施: テーマ決定、チーム登録、Linux環境の是正、作品開発、動画作成、最終提出。
+- 2027-01-01 (Fri) JST: Withdrew. Home network is wireless-only (no wired Ethernet available), and both kunie and makiko run kernel 6.8 with wired interfaces down, so the virtax requirements (kernel 6.17+, wired Ethernet address) cannot be met. No registration, billing, or external submission was made.
